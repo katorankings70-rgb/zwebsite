@@ -1,0 +1,131 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kampala University - Registration Portal</title>
+    <link rel="stylesheet" href="portal.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <img src="ku-logo.png" alt="Kampala University Logo">
+            </div>
+            <h1>Kampala University</h1>
+            <p>Registration Portal</p>
+        </div>
+    </header>
+
+    <nav>
+        <div class="container">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#intakes">Intakes</a></li>
+                <li><a href="#programs">Programs</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <div class="container">
+                <h2>Welcome to Kampala University Registration Portal</h2>
+                <p>Register for your preferred intake period</p>
+            </div>
+        </section>
+
+        <section id="intakes">
+            <div class="container">
+                <h2>Available Intakes</h2>
+                <div class="intake-grid">
+                    <div class="intake-card">
+                        <h3>January Intake</h3>
+                        <p>Registration Deadline: MAY 15th</p>
+                        <button class="register-btn">Register Now</button>
+                    </div>
+                    
+                    <div class="intake-card">
+                        <h3>April Intake</h3>
+                        <p>Registration Deadline: AUGUST 15th</p>
+                        <button class="register-btn">Register Now</button>
+                    </div>
+                    
+                    <div class="intake-card">
+                        <h3>August Intake</h3>
+                        <p>Registration Deadline: July 15th</p>
+                        <button class="register-btn">Register Now</button>
+                    </div>
+                    
+                    <div class="intake-card">
+                        <h3>DECEMBER</h3>
+                        <p>Registration Deadline: September 15th</p>
+                        <button class="register-btn">Register Now</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="registration-form">
+            <div class="container">
+                <h2>Student Registration Form</h2>
+                <form>
+                    <div class="form-group">
+                        <label for="fullname">Full Name:</label>
+                        <input type="text" id="fullname" name="fullname" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="program">Select Program:</label>
+                        <select id="program" name="program" required>
+                            <option value="">-- Select a Program --</option>
+                            <option value="business">Business Administration</option>
+                            <option value="COMPUTER-SCIENCE&INFO.TECH">COMPUTER-SCIENCE INFO.TECH</option>
+                            <option value="ARTS WITH EDUCATION">ARTS WITH EDUCATION</option>
+                            <option value=TOURISM>TOURISM</option>
+                            <option value="law">Law</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Select Intake:</label>
+                        <div class="radio-group">
+                            <input type="radio" id="JAN" name="intake" value="january">
+                            <label for="jan">JANUARY</label>
+                            
+                            <input type="radio" id="APR" name="intake" value="april">
+                            <label for="apr">APRIL</label>
+                            
+                            <input type="radio" id="AUG" name="intake" value="august">
+                            <label for="aug">AUGUST</label>
+                            
+                            <input type="radio" id="DEC" name="intake" value="october">
+                            <label for="oct">DECEMBER</label>
+                        </div>
+                    </div>
+                    
+                    <button type="submit" class="submit-btn">Submit Registration</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Kampala University. All Rights Reserved.</p>
+            <p>Contact: info@kampalauniversity.ac.ug | Tel: +256 123 456 789</p>
+        </div>
+    </footer>
+</body>
+</html>
